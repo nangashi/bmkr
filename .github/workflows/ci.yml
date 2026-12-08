@@ -10,10 +10,10 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install mise
-        uses: jdx/mise-action@v2
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5
 
       - name: Install pnpm dependencies
         run: pnpm install --frozen-lockfile
